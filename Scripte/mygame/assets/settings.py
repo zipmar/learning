@@ -1,0 +1,4 @@
+WIN_SIZE = WIN_W, WIN_H = 1920, 1080
+FONT_SIZE = 14
+FONT_NAME = 'Verdana'
+FPS = True

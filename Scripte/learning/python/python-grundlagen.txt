@@ -1,0 +1,52 @@
+Kurz Beispiele wie die Grundlagen angewendet werden
+
+
+Beispiele von Kommentaren
+--------------------------
+# Dies ist ein Kommentar
+
+"""
+Dies ist ein Kommentar der über mehrer Zeilen gehen kann
+"""
+
+Definieren von Variablen
+---------------------------
+variablenname = value
+
+x = 5     # Type int
+oder
+x = "Hallo"     # Type String oder str
+
+Die Variablen bekommen hier ein Auto Type zugewiesen
+
+Expliziter Cast auf einen Type
+---------------------------------
+x = str(3)    # x will be '3'
+y = int(3)    # y will be 3
+z = float(3)  # z will be 3.0
+
+Um den Type einer Variablen zu bekommen, kann man dies über
+------------------------------------------------------------
+y = "John"
+print(type(Y))
+
+Ausgabe wäre ->  <class 'str'>
+
+Schreibweise
+---------------
+x = "John"
+# ist das gleiche
+x = 'John'
+
+Nicht erlaubte Zeichen im Variablen Namen
+__________________________________________
+2my-  Zahlen und Bindestriche sind nicht erlaubt
+spaces sind auch nicht erlaubt
+
+Variablen Sichtbarkeit
+______________________
+global x  :-> "global" ist das Schlüsselwort um die Variable außerhalb eine Methode sichtbar zu machen
+
+
+
+
