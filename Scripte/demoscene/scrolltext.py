@@ -6,7 +6,6 @@ import sys
 
 class ScrollText:
     """Simple 2d Scrolling Text"""
-
     def __init__(self, surface, text, hpos, color, size=30):
         """
         (pygame.Surface) surface - surface to draw on
